@@ -1,4 +1,3 @@
-
 pipeline {
     agent {
         label 'jenkins-agent'
@@ -17,7 +16,7 @@ pipeline {
 
         stage("Checkout from SCM") {
             steps {
-                git branch: 'main', credentialsId: 'github', url:"https:github.com/OM0126/chatapp_with_jenkins-CD-"
+                git branch: 'main', credentialsId: 'github', url: 'https://github.com/OM0126/chatapp_with_jenkins-CD-.git'
             }
         }
 
