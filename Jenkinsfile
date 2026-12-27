@@ -17,7 +17,7 @@ pipeline {
 
         stage("Checkout from SCM") {
             steps {
-                git branch: 'main', credentialsId: 'github', url: ''
+                git branch: 'main', credentialsId: 'github', url:"https:github.com/OM0126/chatapp_with_jenkins-CD-"
             }
         }
 
@@ -40,7 +40,7 @@ pipeline {
                     git commit -m "Updated Deployment Manifest"
                 """
                 withCredentials([gitUsernamePassword(credentialsId: 'github', gitToolName: 'Default')]) {
-                    sh "git push https://github.com/ HEAD:main"
+                    sh "git push https://github.com/OM0126/chatapp_with_jenkins-CD- HEAD:main"
                 }
             }
         }
