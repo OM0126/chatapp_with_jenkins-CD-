@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: chat-app
-          image: om0126/chat-app-pipeline:1.0.0-29
+          image: om0126/chat-app-pipeline:1.0.0-13
           resources:
             limits:
               memory: "256Mi"
