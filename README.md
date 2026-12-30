@@ -991,20 +991,3 @@ https://github.com/OM0126/chatapp_with_jenkins-CD-
 
 https://hub.docker.com/r/om0126/chat-app-pipeline
 
-## Author
-
-Om Yengantiwar
-
-B.Tech Computer Science and Engineering
-
-Marwadi University
-
-GitHub: [OM0126](https://github.com/OM0126)
-
----
-
-I started this project to learn how to deploy a Django application.
-
-By the end of it, I had spent time understanding Linux, networking, Docker, Kubernetes, databases, cloud infrastructure, automation and troubleshooting.
-
-The configuration files in this repository are the result of that learning process.
